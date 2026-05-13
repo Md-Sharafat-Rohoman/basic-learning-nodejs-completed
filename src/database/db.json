@@ -1,0 +1,20 @@
+[
+    {
+        "id": 2,
+        "name": "Mechanical Keyboard",
+        "description": "RGB backlit mechanical keyboard with blue switches.",
+        "price": 59.5
+    },
+    {
+        "id": 3,
+        "name": "Gaming Headset",
+        "description": "Over-ear headset with noise-canceling microphone.",
+        "price": 45
+    },
+    {
+        "id": 1778647634269,
+        "name": "Portable SSD -1",
+        "description": "1TB external solid-state drive with high-speed USB 3.2 support. -1",
+        "price": 120
+    }
+]
